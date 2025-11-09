@@ -608,7 +608,6 @@
         (ok true)
     )
 )
-
 ;; Award a badge to user
 (define-public (award-badge (user principal) (badge-id uint))
     (let
