@@ -631,7 +631,6 @@
         (ok true)
     )
 )
-
 ;; Create a badge (admin)
 (define-public (create-badge 
     (badge-id uint)
