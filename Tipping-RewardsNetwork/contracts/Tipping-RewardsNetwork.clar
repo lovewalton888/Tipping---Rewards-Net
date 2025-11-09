@@ -704,7 +704,6 @@
         (ok (var-get timestamp-counter))
     )
 )
-
 ;; Withdraw platform revenue (admin)
 (define-public (withdraw-platform-revenue (amount uint))
     (begin
