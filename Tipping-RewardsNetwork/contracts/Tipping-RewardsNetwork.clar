@@ -523,7 +523,6 @@
         (ok true)
     )
 )
-
 ;; Claim accumulated rewards
 (define-public (claim-rewards)
     (let
