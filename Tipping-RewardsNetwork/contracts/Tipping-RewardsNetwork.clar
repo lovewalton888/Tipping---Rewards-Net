@@ -72,7 +72,6 @@
 
 ;; Username lookup
 (define-map username-lookup (string-ascii 50) principal)
-
 ;; Tips with enhanced metadata
 (define-map tips
     uint ;; tip-id
