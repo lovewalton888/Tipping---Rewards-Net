@@ -682,7 +682,6 @@
         (ok true)
     )
 )
-
 ;; Advance epoch
 (define-public (advance-epoch)
     (let
