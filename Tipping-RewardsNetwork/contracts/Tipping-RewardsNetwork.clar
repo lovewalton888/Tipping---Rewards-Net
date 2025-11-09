@@ -126,7 +126,6 @@
         volume-received: uint
     }
 )
-
 ;; Leaderboard entries
 (define-map leaderboard
     {category: uint, rank: uint}
