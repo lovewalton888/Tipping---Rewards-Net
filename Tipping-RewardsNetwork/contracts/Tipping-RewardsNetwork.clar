@@ -556,7 +556,6 @@
         (ok total-claim)
     )
 )
-
 ;; Create a tip goal/challenge
 (define-public (create-tip-goal (target-amount uint) (deadline-offset uint))
     (let
