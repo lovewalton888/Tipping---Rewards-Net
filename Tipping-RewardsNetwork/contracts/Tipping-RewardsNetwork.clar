@@ -344,7 +344,6 @@
         (ok true)
     )
 )
-
 ;; Send a tip with enhanced features
 (define-public (send-tip 
     (recipient principal) 
