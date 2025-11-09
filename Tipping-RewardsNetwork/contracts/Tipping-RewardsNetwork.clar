@@ -155,7 +155,6 @@
 
 ;; Referral tracking
 (define-map referral-rewards principal uint)
-
 ;; Tip goals/challenges
 (define-map tip-goals
     uint ;; goal-id
