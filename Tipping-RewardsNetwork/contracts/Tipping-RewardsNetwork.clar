@@ -269,7 +269,6 @@
 )
 
 ;; Public functions
-
 ;; Register a new user
 (define-public (register-user (username (string-ascii 50)) (bio (string-utf8 280)) (referrer (optional principal)))
     (let
